@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,Precision,Recall,F1 Score,TN,FP,FN,TP,Test Business Cost
+Logistic Regression,0.15,0.7333333333333333,0.4429223744292237,0.941747572815534,0.6024844720496895,255,122,6,97,43800

@@ -1,0 +1,5 @@
+{
+    "model": "Logistic Regression",
+    "threshold": 0.15,
+    "validation_business_cost": 58500
+}

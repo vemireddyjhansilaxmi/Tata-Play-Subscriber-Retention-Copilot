@@ -1,0 +1,5 @@
+{
+    "selected_model": "Random Forest",
+    "threshold": 0.2,
+    "validation_business_cost": 56100
+}

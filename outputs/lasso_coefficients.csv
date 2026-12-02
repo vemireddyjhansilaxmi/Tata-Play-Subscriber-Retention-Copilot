@@ -1,0 +1,10 @@
+Feature,Coefficient,Status
+tenure_months,0.0,Removed
+age,0.0,Removed
+add_on_count,-0.991182514278288,Selected
+monthly_recharge_inr,270.00122211218456,Selected
+hours_watched_per_week,-0.0,Removed
+hd_hours_per_week,31.145429180942248,Selected
+sports_hours_per_week,23.82133627402246,Selected
+channels_watched,0.0,Removed
+support_calls_90d,-0.9411446183763801,Selected

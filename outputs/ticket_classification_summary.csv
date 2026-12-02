@@ -1,0 +1,4 @@
+prompt,valid_predictions,correct_predictions,accuracy_percent,recovered_rate_limits
+Weak Prompt,0,0,,18
+Strong Zero-Shot Prompt,150,126,84.0,18
+Few-Shot Prompt,150,145,96.66666666666667,18

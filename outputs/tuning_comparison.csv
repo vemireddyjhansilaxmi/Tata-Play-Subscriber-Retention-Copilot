@@ -1,0 +1,3 @@
+Model,Best Parameters,Mean CV F1,F1 Std
+Logistic Regression,{'model__C': 1},0.5151349315774831,0.08002483819561099
+Random Forest,"{'model__max_depth': None, 'model__max_features': 7, 'model__n_estimators': 100}",0.4734529563594352,0.05808641396558161

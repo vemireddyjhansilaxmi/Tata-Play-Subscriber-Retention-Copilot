@@ -1,0 +1,2 @@
+Selected Model,Threshold,Accuracy,Precision,Recall,F1 Score,TN,FP,FN,TP,Test Business Cost
+Random Forest,0.2,0.7416666666666667,0.44878048780487806,0.8932038834951457,0.5974025974025974,264,113,11,92,47100
